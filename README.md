@@ -3,6 +3,8 @@
   <img src="assets/whale-light.svg" alt="senmuuuu@github. Role: student. Builds: open-source AI tools. Favorite: DeepSeek. Ships to: DeepSeek Harness." width="100%">
 </picture>
 
+> Stuck is where the grind begins.
+
 学生，做开源 AI 工具，很喜欢 DeepSeek。
 
 - **[Universal Diagnostic Tutor](https://github.com/SenmuuuuW/universal-diagnostic-tutor-skill)**: finds where you’re stuck before it explains. Runs natively in DeepSeek Harness.
